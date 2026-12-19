@@ -1,1 +1,22 @@
-sv_cheats 1; bot_kick; mp_warmup_end; mp_freezetime 0; mp_roundtime_defuse 60; mp_ignore_round_win_conditions 1; mp_respawn_on_death_t 1; mp_respawn_on_death_ct 1; mp_buy_anywhere 1; mp_buytime 9999; mp_maxmoney 60000; mp_startmoney 60000; sv_infinite_ammo 1; ammo_grenade_limit_total 5; sv_grenade_trajectory_prac_pipreview 1; sv_grenade_trajectory_prac_trailtime 4; sv_showimpacts 1; buddha 1; buddha_reset_hp 100; mp_restartgame 1
+sv_cheats 1; mp_drop_knife_enable 1; bot_kick; mp_warmup_end; mp_freezetime 0; mp_roundtime_defuse 60; mp_ignore_round_win_conditions 1; mp_respawn_on_death_t 1; mp_respawn_on_death_ct 1; mp_buy_anywhere 1; mp_buytime 9999; mp_maxmoney 60000; mp_startmoney 60000; sv_infinite_ammo 1; ammo_grenade_limit_total 5; sv_grenade_trajectory_prac_pipreview 1; sv_grenade_trajectory_prac_trailtime 4; sv_showimpacts 1; buddha 1; buddha_reset_hp 100; mp_restartgame 1
+
+Bayonet	subclass_change 500
+Classic Knife	subclass_change 503
+Flip Knife	subclass_change 505
+Gut Knife	subclass_change 506
+Karambit	subclass_change 507
+M9 Bayonet	subclass_change 508
+Huntsman	subclass_change 509
+Falchion	subclass_change 512
+Bowie	subclass_change 514
+Butterfly	subclass_change 515
+Shadow Daggers	subclass_change 516
+Paracord	subclass_change 517
+Survival	subclass_change 518
+Ursus	subclass_change 519
+Navaja	subclass_change 520
+Nomad	subclass_change 521
+Stiletto	subclass_change 522
+Talon	subclass_change 523
+Skeleton	subclass_change 525
+Kukri	subclass_change 526
